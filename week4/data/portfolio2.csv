@@ -1,0 +1,9 @@
+﻿Asset,Shares,Price,Type,Country
+AAPL,25,182.52,Stock,USA
+MSFT,15,338.11,Stock,USA
+SHEL,40,28.75,Stock,UK
+SONY,30,82.4,Stock,Japan
+BHP,50,44.6,Stock,Australia
+GOVT,100,22.15,Bond,USA
+CORP,75,25.4,Bond,International
+Cash,5000,1,Cash,Global

@@ -1,0 +1,6 @@
+﻿Ticker,Type,Region,Shares
+AAPL,Stock,USA,50
+MSFT,Stock,USA,30
+TSM,Stock,Taiwan,100
+BND,Bond,USA,200
+Cash,Cash,USA,25000
